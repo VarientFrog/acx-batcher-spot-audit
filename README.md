@@ -24,3 +24,7 @@ A browser console script for [ACX](https://www.acx.com/dashboard) audio upload p
 
 - This is an unofficial helper script, not an ACX feature.
 - Wait for all uploads and processing to finish, verify track order and running time, and review ACX's [audio submission requirements](https://help.acx.com/s/article/what-are-the-acx-audio-submission-requirements) before submitting for review.
+
+## Support
+
+If this saved you some time or wrist strain, you can buy me a coffee here: [buymeacoffee.com/daveperry](https://buymeacoffee.com/daveperry)
